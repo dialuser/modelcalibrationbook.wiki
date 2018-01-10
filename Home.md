@@ -1,5 +1,5 @@
 This repository includes codes used for the examples in the following book,
-## Model Calibration and Parameter Estimation: For Environmental and Water Resource Systems, by Nezheng Sun and Alexander Y. Sun, Springer, 2015.  
+## _Model Calibration and Parameter Estimation: For Environmental and Water Resource Systems_, by Nezheng Sun and Alexander Y. Sun, Springer, 2015.  
 
 ### Backmatter
 
